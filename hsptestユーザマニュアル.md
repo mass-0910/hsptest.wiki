@@ -1,9 +1,8 @@
 hsptestは、HSP3で書かれたプログラムをテストするためのコマンドラインツールです。  
 コマンドプロンプトやPowershellなどのシェルから使用できます。
 
-## クイックスタート
-
-まず、以下のようなテストスクリプトを作ってください。
+***
+テストスクリプトは以下のように書くことができます。
 ```AngelScript
 // test.hspの中身
 #include "assertion.as"
@@ -15,7 +14,7 @@ hsptestは、HSP3で書かれたプログラムをテストするためのコマ
     assertEqual plus42(1), 45
     return
 ```
-このテストスクリプトを実行するには、テストスクリプトが入っているフォルダに移動し、以下のコマンドを実行してください。
+このテストスクリプトを実行するには、テストスクリプトが入っているディレクトリに移動し、以下のコマンドを実行してください。
 ```shell
 > hsptest -v
 ```
@@ -33,6 +32,7 @@ test.hsp::test_routine: FAILED at line 8 of test.hsp: Assertion was failed      
 ## 資料
 
 - [インストール方法](https://github.com/mass-0910/hsptest/wiki/%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E6%96%B9%E6%B3%95)
+- クイックスタート
 - 使い方ガイド
 - hsptest開発者ドキュメント
 - [ライセンス](https://github.com/mass-0910/hsptest/blob/main/LICENSE.md)
