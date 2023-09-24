@@ -32,8 +32,8 @@ test.hsp::test_routine: FAILED at line 8 of test.hsp: Assertion was failed      
 ## 資料
 
 - [インストール方法](https://github.com/mass-0910/hsptest/wiki/%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E6%96%B9%E6%B3%95)
-- クイックスタート
-- 使い方ガイド
+- [クイックスタート](https://github.com/mass-0910/hsptest/wiki/%E3%82%AF%E3%82%A4%E3%83%83%E3%82%AF%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88)
+- [使い方ガイド](https://github.com/mass-0910/hsptest/wiki/%E4%BD%BF%E3%81%84%E6%96%B9%E3%82%AC%E3%82%A4%E3%83%89)
 - hsptest開発者ドキュメント
 - [ライセンス](https://github.com/mass-0910/hsptest/blob/main/LICENSE.md)
 
