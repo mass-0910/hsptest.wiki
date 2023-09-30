@@ -3,7 +3,7 @@ hsptestは、HSP3で書かれたプログラムをテストするためのコマ
 
 ***
 テストスクリプトは以下のように書くことができます。
-```ActionScript
+```
 // test.hspの中身
 #include "assertion.as"
 
