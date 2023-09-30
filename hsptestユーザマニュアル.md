@@ -5,7 +5,7 @@ hsptestは、HSP3で書かれたプログラムをテストするためのコマ
 テストスクリプトは以下のように書くことができます。
 ```
 // test.hspの中身
-#include "assertion.as"
+#include "hsptest_assertion.as"
 
 #deffunc plus42 int x
     return x + 42
