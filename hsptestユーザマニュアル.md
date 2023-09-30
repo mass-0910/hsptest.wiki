@@ -40,4 +40,4 @@ test.hsp::test_routine: FAILED at line 8 of test.hsp: Assertion was failed      
 ## バグ報告について
 
 既知のバグはGitHubの[issue](https://github.com/mass-0910/hsptest/issues)にまとめてあります。  
-また、hsptestのバグを見つけた際は、issueに内容を投稿していただければ幸いです。
+また、hsptestのバグを見つけた際は、issueにバグの内容を投稿していただければ幸いです。
